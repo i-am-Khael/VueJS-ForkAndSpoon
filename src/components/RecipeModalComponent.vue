@@ -1,4 +1,4 @@
-<script setup>
+ <script setup>
 import LoadingComponent from './LoadingComponent.vue';
 import { CircleX, Tv } from '@lucide/vue';
 
@@ -21,12 +21,12 @@ const emit = defineEmits('close-modal');
 <template>
 	<section
 	  @click.self="emit('close-modal')"
-	  class="w-full h-screen pt-18 fixed top-0 left-0 flex items-center justify-center z-20 bg-dark/60 cursor-pointer"
+	  class="w-full h-screen pt-18 fixed top-0 left-0 flex items-center justify-center inset-0 z-20 bg-dark/60 cursor-pointer"
 	>
 
 	  <LoadingComponent v-if="props.loading" />
 
-		<div v-else class="min-w-250 max-w-250 min-h-[95%] max-h-[95%] rounded bg-light dark:bg-space-indigo dark:text-light overflow-y-scroll shadow-md text-space-indigo relative">
+		<div v-else class="w-full max-w-4xl max-h-[95%] mx-4 rounded bg-light dark:bg-space-indigo dark:text-light overflow-y-scroll shadow-md text-space-indigo relative">
 
 		  <div
 				@click="emit('close-modal')"
@@ -43,7 +43,7 @@ const emit = defineEmits('close-modal');
 
       <div class="p-4">
         <h2 class="text-4xl">{{ props.recipe.strMeal }}</h2>
-        <div class="mt-2 inline-flex items-center justify-center gap-4">
+        <div class="mt-2 flex flex-wrap items-center gap-2 sm:gap-3">
           <span class="px-4 py-1 rounded-full text-light bg-tiger-flame">{{ props.recipe.strCountry }}</span>
           <span class="px-4 py-1 rounded-full text-light bg-verdigris">{{ props.recipe.strCategory }}</span>
           <a
@@ -58,20 +58,20 @@ const emit = defineEmits('close-modal');
         </div>
       </div>
 
-      <div class="w-full p-4 grid grid-cols-2 gap-6">
+      <div class="w-full p-4 grid grid-cols-1 sm:grid-cols-2 gap-6">
         <div>
           <h3 class="text-xl">Ingredients</h3>
           <div
             v-for="ingredient, index in props.recipe.ingredients"
             :key="index"
           >
-            <div class="w-full mt-4 flex items-center justify-between" >
+            <div class="w-full mt-4 pb-2 flex items-center justify-between border-b border-dark/15 dark:border-light/15" >
               <span>{{ ingredient.ingredient }}</span>
               <span>{{ ingredient.measure }}</span>
             </div>
           </div>
         </div>
-        <div>
+        <div class="mt-6 sm:mt-0">
           <h4 class="mb-4 text-xl">Method</h4>
           <p class="leading-[1.75] whitespace-pre-line">{{ props.recipe.strInstructions }}</p>
         </div>

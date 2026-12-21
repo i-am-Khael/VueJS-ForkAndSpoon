@@ -27,7 +27,7 @@ const selectCategory = (category) => {
 <template>
   <section class="container mx-auto py-6">
 
-    <div class="">
+    <div class="px-4">
       <h2 class="text-3xl">Browse by category</h2>
       <p class="text-md">Good food, less guesswork.</p>
     </div>
@@ -39,7 +39,7 @@ const selectCategory = (category) => {
 
     <div
       v-else
-      class="w-full py-6 overflow-x-scroll inline-flex items-center gap-4"
+      class="w-full px-4 py-6 overflow-x-scroll inline-flex items-center gap-4"
     >
       <button
         v-for="category in props.categories"

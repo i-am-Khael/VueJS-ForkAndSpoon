@@ -14,7 +14,7 @@ const emit = defineEmits(['toggle-dark']);
 
 <template>
 <header class="w-full sticky top-0 bg-light-surface text-space-indigo dark:bg-space-indigo dark:text-light shadow-xl shadow-dark/20 dark:shadow-dark/50 z-50">
-  <nav class="container mx-auto py-3 flex items-center justify-between">
+  <nav class="container mx-auto px-4 py-3 flex items-center justify-between">
     <div class="inline-flex items-center justify-center gap-3">
       <img
         class="w-12 h-12"

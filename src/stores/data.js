@@ -41,10 +41,12 @@ export const useDataStore = defineStore('dataStore', {
         const ingredient = (meal[`strIngredient${index}`] || '').trim();
         const measure = (meal[`strMeasure${index}`] || '').trim();
         if (ingredients) {
-          ingredients.push({
-            ingredient: ingredient,
-            measure: measure
-          });
+          if (ingredient !== '' && measure !== '') {
+            ingredients.push({
+              ingredient: ingredient,
+              measure: measure
+            });
+          }
         }
       }
 
