@@ -1,0 +1,32 @@
+@import "tailwindcss";
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+@theme {
+  --font-telma: 'Telma', cursive;
+  --font-synonym: 'Synonym', sans-serif;
+  --font-amulya: 'Amulya', sans-serif;
+  --color-light: hsl(45, 8%, 90%);
+  --color-light-surface: hsl(40, 4%, 85%);
+  --color-dark: hsl(233, 39%, 9%);
+  --color-dark-surface: hsl(225, 28%, 14%);
+  --color-tiger-flame: hsl(13, 90%, 58%);
+  --color-space-indigo: hsl(248, 31%, 23%);
+  --color-verdigris: hsl(173, 70%, 35%);
+  --color-punch-red: hsl(353, 81%, 51%);
+  --color-lime-cream: hsl(71, 58%, 64%);
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: var(--font-amulya);
+  font-weight: 700;
+}
+
+p {
+  font-family: var(--font-synonym);
+  font-weight: 400;
+}
+
+.text-logo {
+  font-family: var(--font-telma);
+}
